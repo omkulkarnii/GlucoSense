@@ -13,7 +13,6 @@
 ### An Experimental IoT and Machine Learning Research Prototype
 
 </div>
-
 GlucoSense is an experimental non-invasive glucose monitoring research project that explores the use of optical sensing, physiological signals, IoT hardware, and Machine Learning for glucose estimation.
 
 The system integrates an ESP32-based sensor platform with a full-stack web application, cloud database, and an experimental ML pipeline to collect, process, visualize, and analyze sensor readings.
